@@ -26,8 +26,8 @@ I enjoy building practical applications across **artificial intelligence, cybers
 | Project | Description | Links |
 |---|---|---|
 | **WebGuard** | Website security assessment and vulnerability scanning | [Repository](https://github.com/Rahul1613/WebGuard-Website-Security-Vulnerability-Scanner) |
-| **PhishGuard AI** | Machine-learning-based phishing URL classification | [GitHub](https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE) · [Live Demo](https://phishing-detection-ai-powered.netlify.app) |
 | **CrackStation** | Desktop GUI for security testing utilities | [Repository](https://github.com/Rahul1613/crackstation) |
+| **PhishGuard AI** | Machine-learning-based phishing URL classification | [GitHub](https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE) · [Live Demo](https://phishing-detection-ai-powered.netlify.app) |
 | **SecurePass AI** | Client-side password strength analysis | [GitHub](https://github.com/Rahul1613/SecurePass-AI-) · [Live Demo](https://securepass-ai.netlify.app) |
 | **Scalnex** | Business growth and job discovery platform | [GitHub](https://github.com/Rahul1613/Scalnex-Intelligent-Business-Growth-Networking-Job-Platform) · [Live Demo](https://scalnex-businessgrowthplatform.netlify.app) |
 | **Victarc** | Gamified fitness and personal-growth platform | [GitHub](https://github.com/Rahul1613/Victarc) · [Website](https://victarc.in) |
@@ -149,8 +149,8 @@ I enjoy building practical applications across **artificial intelligence, cybers
 </p>
 
 - **WebGuard:** Website security assessment and vulnerability scanning.
-- **PhishGuard AI:** Machine-learning-based phishing URL detection.
 - **CrackStation:** Desktop interface for selected security testing tools.
+- **PhishGuard AI:** Machine-learning-based phishing URL detection.
 - **SecurePass AI:** Password strength analysis and security guidance.
 
 ---
