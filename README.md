@@ -2,15 +2,21 @@
 
 ### AI/ML Engineer | Cybersecurity | Full-Stack Developer
 
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%2FML-Engineer-7C3AED?style=for-the-badge" alt="AI and ML" />
+  <img src="https://img.shields.io/badge/Cybersecurity-Ethical_Hacking-00B8D9?style=for-the-badge" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Full--Stack-Developer-16A34A?style=for-the-badge" alt="Full-stack development" />
+</p>
+
 I'm **Rahul Hiratsingh Sisode**, an AI & ML Engineering graduate from Gharda Institute of Technology, Mumbai University. I hold a Diploma in Computer Science and am pursuing an online MBA through Symbiosis Centre for Distance Learning.
 
-I enjoy building practical applications across **artificial intelligence, cybersecurity, automation, and full-stack development**. My focus is on creating useful software, developing secure applications, and turning ideas into working products.
+I enjoy building practical applications across **artificial intelligence, cybersecurity, automation, and full-stack development**. My goal is to turn ideas into useful products while continuously improving my engineering and security skills.
 
-- 🤖 AI/ML applications, Python development, and automation
-- 🔐 Ethical hacking training, application security, and vulnerability assessment
-- 💻 Full-stack web development and REST APIs
-- 🐧 Linux environments, including Kali Linux and Ubuntu
-- 🚀 Building and deploying practical software projects
+- 🤖 Exploring AI/ML applications and intelligent automation
+- 🔐 Learning and applying ethical hacking and application security
+- 💻 Building full-stack web applications and REST APIs
+- 🐧 Working with Kali Linux, Ubuntu, and Linux security environments
+- 🚀 Building, testing, and deploying practical software projects
 - 🤝 Open to collaboration, technical discussions, and opportunities
 
 ---
@@ -20,13 +26,13 @@ I enjoy building practical applications across **artificial intelligence, cybers
 | Project | Description | Links |
 |---|---|---|
 | **WebGuard** | Website security assessment and vulnerability scanning | [Repository](https://github.com/Rahul1613/WebGuard-Website-Security-Vulnerability-Scanner) |
-| **PhishGuard AI** | Phishing URL classification using machine learning and a web dashboard | [GitHub](https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE) · [Live Demo](https://phishing-detection-ai-powered.netlify.app) |
-| **CrackStation** | Desktop GUI integrating security testing utilities | [Repository](https://github.com/Rahul1613/crackstation) |
+| **PhishGuard AI** | Machine-learning-based phishing URL classification | [GitHub](https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE) · [Live Demo](https://phishing-detection-ai-powered.netlify.app) |
+| **CrackStation** | Desktop GUI for security testing utilities | [Repository](https://github.com/Rahul1613/crackstation) |
 | **SecurePass AI** | Client-side password strength analysis | [GitHub](https://github.com/Rahul1613/SecurePass-AI-) · [Live Demo](https://securepass-ai.netlify.app) |
-| **Scalnex** | Business growth and job discovery platform with role-based access control | [GitHub](https://github.com/Rahul1613/Scalnex-Intelligent-Business-Growth-Networking-Job-Platform) · [Live Demo](https://scalnex-businessgrowthplatform.netlify.app) |
-| **Victarc** | Fitness and personal-growth platform with gamification | [GitHub](https://github.com/Rahul1613/Victarc) · [Live Website](https://victarc.in) |
+| **Scalnex** | Business growth and job discovery platform | [GitHub](https://github.com/Rahul1613/Scalnex-Intelligent-Business-Growth-Networking-Job-Platform) · [Live Demo](https://scalnex-businessgrowthplatform.netlify.app) |
+| **Victarc** | Gamified fitness and personal-growth platform | [GitHub](https://github.com/Rahul1613/Victarc) · [Website](https://victarc.in) |
 | **Hyrinx** | Website rental marketplace | [Repository](https://github.com/Rahul1613/hyrinx-rental-website) |
-| **Om Construction** | Responsive corporate website and project gallery | [GitHub](https://github.com/Rahul1613/Om-construction-profile) · [Live Website](https://omconstruction.in) |
+| **Om Construction** | Corporate website and project gallery | [GitHub](https://github.com/Rahul1613/Om-construction-profile) · [Website](https://omconstruction.in) |
 | **GitaMind** | AI-related project | [Repository](https://github.com/Rahul1613/GitaMind) |
 
 ---
@@ -76,72 +82,84 @@ I enjoy building practical applications across **artificial intelligence, cybers
 
 ---
 
-## 🛡️ Ethical Hacking & Cybersecurity
+## 🛡️ Cybersecurity & Ethical Hacking
 
-**Training:** Ethical hacking / CEH course completed at ICE Institute. See the credential on my certificate for the exact course or certification title.
+**Training:** Ethical Hacking / CEH course — ICE Institute
 
-### 🐧 Operating Systems & Scripting
+### 🐧 Operating Systems
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
 ### 🔎 Reconnaissance & Network Scanning
 
-`Nmap` · `Whois` · `theHarvester` · `Amass` · `Subfinder` · `Netcat` · `Masscan`
+`Nmap` · `WHOIS` · `theHarvester` · `Traceroute` · `Netcat`
 
-### 🌐 Web Application Security
+### 🌐 Web Application & Vulnerability Testing
 
-`Burp Suite` · `OWASP ZAP` · `SQLmap` · `Nikto` · `ffuf` · `Gobuster` · `WPScan`
+`Burp Suite` · `OWASP ZAP` · `SQLmap` · `Nikto` · `Nessus` · `Metasploit Framework`
 
-### 🧪 Vulnerability Assessment & Exploitation Labs
+### 🔐 Password & Network Security
 
-`Metasploit Framework` · `Searchsploit` · `Nessus` · `Greenbone/OpenVAS` · `Nuclei`
+`Hashcat` · `John the Ripper` · `Hydra` · `Wireshark` · `tcpdump` · `Aircrack-ng`
 
-### 🔐 Password Security & Auditing
+### 🦠 Malware Analysis & Forensics
 
-`Hashcat` · `John the Ripper` · `Hydra` · `CeWL` · `Crunch`
+`VirusTotal` · `Autopsy` · `Volatility` · `CyberChef`
 
-### 📡 Network & Wireless Analysis
+### ☁️ Cloud & Container Security
 
-`Wireshark` · `tcpdump` · `Aircrack-ng` · `Kismet` · `Bettercap`
+`Docker` · `Kubernetes` · `Trivy`
 
-### 🕵️ Digital Forensics & Incident Response
+### 📚 Security Frameworks & Concepts
 
-`Autopsy` · `Volatility` · `FTK Imager` · `ExifTool` · `CyberChef`
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-BA1B1B?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![CVE](https://img.shields.io/badge/CVE-Vulnerability_Research-6A5ACD?style=for-the-badge)
 
-### 🧰 Secure Code & Dependency Analysis
-
-`Semgrep` · `Bandit` · `Gitleaks` · `Trivy` · `OWASP Dependency-Check` · `CodeQL`
-
-### 📚 Security Concepts & Methodologies
-
-- OWASP Top 10
-- CVE and CVSS
-- SAST and DAST
-- Phishing and URL analysis
+- Cyber Kill Chain and MITRE ATT&CK
+- Footprinting, reconnaissance, scanning, and enumeration
 - Vulnerability assessment and reporting
-- Applied cryptography and password security
-- JWT authentication and role-based access control (RBAC)
-- Secure coding and remediation
+- Password security and cryptography
+- Phishing and social engineering awareness
+- Web application, API, wireless, and network security
+- Malware analysis and digital forensics fundamentals
+- Cloud, container, IoT, and mobile security fundamentals
+- IDS/IPS, firewall security, and incident management
 
-### 🔐 Security Projects
+*This is a concise selection of tools and concepts relevant to my training. It does not imply that every tool has been independently mastered. Security testing is performed only on systems I own or have explicit authorization to assess.*
 
-- [WebGuard — Website Security Vulnerability Scanner](https://github.com/Rahul1613/WebGuard-Website-Security-Vulnerability-Scanner)
-- [PhishGuard AI — Phishing Detection Engine](https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE)
-- [CrackStation — Security Testing GUI](https://github.com/Rahul1613/crackstation)
-- [SecurePass AI — Password Security Analyzer](https://github.com/Rahul1613/SecurePass-AI-)
+---
 
-*I use security tools for authorized assessments, controlled labs, and defensive research. Tool lists reflect areas of practice and study; not every tool or feature is necessarily used in every project.*
+## 🔐 Cybersecurity Projects
+
+<p>
+  <a href="https://github.com/Rahul1613/WebGuard-Website-Security-Vulnerability-Scanner">
+    <img src="https://img.shields.io/badge/Explore-WebGuard-00B8D9?style=for-the-badge&logo=github&logoColor=white" alt="Explore WebGuard" />
+  </a>
+  <a href="https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE">
+    <img src="https://img.shields.io/badge/Explore-PhishGuard_AI-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore PhishGuard AI" />
+  </a>
+  <a href="https://github.com/Rahul1613/crackstation">
+    <img src="https://img.shields.io/badge/Explore-CrackStation-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="Explore CrackStation" />
+  </a>
+</p>
+
+- **WebGuard:** Website security assessment and vulnerability scanning.
+- **PhishGuard AI:** Machine-learning-based phishing URL detection.
+- **CrackStation:** Desktop interface for selected security testing tools.
+- **SecurePass AI:** Password strength analysis and security guidance.
 
 ---
 
 ## 💼 Experience
 
 **Python Developer Intern — PHP Web World**
-- Developed a Python-based Library Management System.
-- Refactored legacy modules and improved application structure.
+- Worked on a Python-based Library Management System.
+- Improved application structure by refactoring legacy modules.
 
 **UI/UX Design Intern — CODEC Technologies**
 - Designed wireframes and UI prototypes using user-centered design principles.
@@ -173,17 +191,17 @@ I enjoy building practical applications across **artificial intelligence, cybers
 - Generative AI — Outskill
 - Python Workshop — IIT Bombay
 - Node.js & MongoDB Bootcamp — DevTown / DSC
-- **Top 8 finish — Codebits Hackathon**
+- 🏆 **Top 8 finish — Codebits Hackathon**
 
-*List only credentials you have completed and use the exact names shown on your certificates.*
+*Use the exact credential titles shown on your certificates.*
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rahul1613&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Rahul's GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul1613&theme=tokyonight&hide_border=true" alt="Rahul's contribution streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rahul1613&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul1613&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 <p align="center">
@@ -202,7 +220,7 @@ I enjoy building practical applications across **artificial intelligence, cybers
 
 ## 🌐 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/rahul-s-371873250">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -219,7 +237,9 @@ I enjoy building practical applications across **artificial intelligence, cybers
 
 ---
 
-<p align="center"><i>Building, learning, and improving — one project at a time.</i></p>
+<p align="center">
+  <i>Building, learning, and securing — one project at a time.</i>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rahul1613&style=flat-square&color=blue" alt="Profile views" />
