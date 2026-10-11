@@ -33,7 +33,7 @@ I enjoy building practical applications across **artificial intelligence, cybers
 | **Victarc** | Gamified fitness and personal-growth platform | [GitHub](https://github.com/Rahul1613/Victarc) · [Website](https://victarc.in) |
 | **Hyrinx** | Website rental marketplace | [Repository](https://github.com/Rahul1613/hyrinx-rental-website) |
 | **Om Construction** | Corporate website and project gallery | [GitHub](https://github.com/Rahul1613/Om-construction-profile) · [Website](https://omconstruction.in) |
-| **GitaMind** | AI-related project | [Repository](https://github.com/Rahul1613/GitaMind) |
+| **GitaMind** | Bhagavad Gita app with a FastAPI backend and React + Vite frontend | [Repository](https://github.com/Rahul1613/GitaMind) |
 
 ---
 
@@ -193,15 +193,13 @@ I enjoy building practical applications across **artificial intelligence, cybers
 - Node.js & MongoDB Bootcamp — DevTown / DSC
 - 🏆 **Top 8 finish — Codebits Hackathon**
 
-*Use the exact credential titles shown on your certificates.*
-
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rahul1613&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul1613&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Rahul1613&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 <p align="center">
