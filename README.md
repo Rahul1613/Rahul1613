@@ -1,18 +1,19 @@
 # 👋 Hi, I'm Rahul Sisode
 
-### AI/ML Engineer | Cybersecurity | Full-Stack Developer
+### AI/ML Engineer | Open-Source Maintainer | Cybersecurity | Full-Stack Developer
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI%2FML-Engineer-7C3AED?style=for-the-badge" alt="AI and ML" />
   <img src="https://img.shields.io/badge/Cybersecurity-Ethical_Hacking-00B8D9?style=for-the-badge" alt="Cybersecurity" />
   <img src="https://img.shields.io/badge/Full--Stack-Developer-16A34A?style=for-the-badge" alt="Full-stack development" />
+  <img src="https://img.shields.io/badge/Open_Source-AgentForge-14B8A6?style=for-the-badge" alt="Open Source" />
 </p>
 
 I'm **Rahul Hiratsingh Sisode**, an AI & ML Engineering graduate from Gharda Institute of Technology, Mumbai University. I hold a Diploma in Computer Science and am pursuing an online MBA through Symbiosis Centre for Distance Learning.
 
-I enjoy building practical applications across **artificial intelligence, cybersecurity, automation, and full-stack development**. My goal is to turn ideas into useful products while continuously improving my engineering and security skills.
+I enjoy building practical applications across **artificial intelligence, cybersecurity, automation, and full-stack development**. Currently maintaining **[AgentForge](https://github.com/Rahul1613/agentforge)**, an open-source Python AI agent framework on PyPI (`agentforge-lite`).
 
-- 🤖 Exploring AI/ML applications and intelligent automation
+- 🤖 Building AI/ML applications and open-source agent tooling ([AgentForge](https://github.com/Rahul1613/agentforge))
 - 🔐 Learning and applying ethical hacking and application security
 - 💻 Building full-stack web applications and REST APIs
 - 🐧 Working with Kali Linux, Ubuntu, and Linux security environments
@@ -25,6 +26,7 @@ I enjoy building practical applications across **artificial intelligence, cybers
 
 | Project | Description | Links |
 |---|---|---|
+| **AgentForge** | Minimal Python 3.11+ AI agent framework with direct HTTP providers (`httpx`), workspace-sandboxed tools, SQLite FTS5 memory, DAG planning, and multi-agent handoffs | [GitHub](https://github.com/Rahul1613/agentforge) · [Docs](https://rahul1613.github.io/agentforge/) · [PyPI](https://pypi.org/project/agentforge-lite/) |
 | **WebGuard** | Website security assessment and vulnerability scanning | [Repository](https://github.com/Rahul1613/WebGuard-Website-Security-Vulnerability-Scanner) |
 | **PhishGuard AI** | Machine-learning-based phishing URL classification | [GitHub](https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE) · [Live Demo](https://phishing-detection-ai-powered.netlify.app) |
 | **CrackStation** | Desktop GUI for security testing utilities | [Repository](https://github.com/Rahul1613/crackstation) |
@@ -52,6 +54,7 @@ I enjoy building practical applications across **artificial intelligence, cybers
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -63,6 +66,7 @@ I enjoy building practical applications across **artificial intelligence, cybers
 
 ### 🤖 AI, Machine Learning & Data
 
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -74,9 +78,11 @@ I enjoy building practical applications across **artificial intelligence, cybers
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
