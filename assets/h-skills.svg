@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="64" viewBox="0 0 760 64">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7C3AED"/><stop offset=".5" stop-color="#00B8D9"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
+<filter id="b"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<rect x="2" y="10" width="5" height="34" rx="2.5" fill="url(#g)"><animate attributeName="height" values="10;34;34" keyTimes="0;.15;1" dur="4s" repeatCount="indefinite"/></rect>
+<text x="22" y="40" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-weight="700" font-size="30" letter-spacing="2"><tspan fill="#00B8D9">// </tspan><tspan fill="url(#g)">TECH ARSENAL</tspan><animate attributeName="opacity" values="0;1" dur=".8s" fill="freeze"/></text>
+<line x1="4" y1="54" x2="756" y2="54" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+<line x1="4" y1="54" x2="756" y2="54" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-dasharray="90 662"><animate attributeName="stroke-dashoffset" values="90;-662" dur="3.2s" repeatCount="indefinite"/></line>
+<line x1="4" y1="54" x2="756" y2="54" stroke="#00B8D9" stroke-width="5" stroke-linecap="round" stroke-dasharray="90 662" filter="url(#b)" opacity=".7"><animate attributeName="stroke-dashoffset" values="90;-662" dur="3.2s" repeatCount="indefinite"/></line>
+</svg>
