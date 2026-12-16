@@ -1,227 +1,351 @@
 
-<!-- ===================================================== -->
-<!--             RAHUL SISODE | GITHUB PROFILE             -->
-<!-- ===================================================== -->
+<!--
+╔══════════════════════════════════════════════════════════════╗
+║                 RAHUL SISODE // SYSTEM ONLINE                ║
+║           AI ENGINEERING // CYBERSECURITY // DEVELOPMENT     ║
+╚══════════════════════════════════════════════════════════════╝
+-->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,40:312E81,100:06B6D4&text=RAHUL%20SISODE&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%2F%20ML%20ENGINEER%20%7C%20CYBERSECURITY%20%7C%20FULL%20STACK&descSize=14&descAlignY=62&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,45:061A20,100:020617&height=180&section=header&text=RAHUL%20SISODE&fontSize=58&fontColor=00F5D4&fontAlignY=43&desc=AI%20ENGINEERING%20%2F%2F%20CYBERSECURITY%20%2F%2F%20FULL%20STACK&descSize=13&descColor=94FDF0&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Rahul+Sisode;AI%2FML+Engineer+%7C+Open+Source+Maintainer;Building+Intelligent+AI+Applications;Exploring+Cybersecurity+%26+Automation;Creator+%26+Maintainer+of+AgentForge"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=850&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+AI%2FML+ENGINEER+%7C+SYSTEM+BUILDER;%3E+CYBERSECURITY+%7C+ETHICAL+HACKING;%3E+OPEN-SOURCE+MAINTAINER+%7C+AGENTFORGE;%3E+BUILDING+INTELLIGENT+SYSTEMS...;%3E+ACCESS+GRANTED_"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/AI%2FML-Engineer-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cybersecurity-Ethical_Hacking-00B8D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Full--Stack-Developer-16A34A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Open_Source-AgentForge-14B8A6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SYSTEM-ACTIVE-00F5D4?style=flat-square&logo=linux&logoColor=00F5D4"/>
+<img src="https://img.shields.io/badge/DOMAIN-ARTIFICIAL_INTELLIGENCE-00F5D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/DOMAIN-CYBERSECURITY-00F5D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/FOCUS-OPEN_SOURCE-00F5D4?style=flat-square"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Rahul1613&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/Rahul1613?style=for-the-badge&color=7C3AED&label=FOLLOWERS"/>
+<a href="https://github.com/Rahul1613">
+<img src="https://komarev.com/ghpvc/?username=Rahul1613&style=flat-square&color=00F5D4&label=SYSTEM+VISITORS"/>
+</a>
+
+<a href="https://github.com/Rahul1613?tab=followers">
+<img src="https://img.shields.io/github/followers/Rahul1613?style=flat-square&color=00F5D4&label=NETWORK+FOLLOWERS"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
+
+### `01 // IDENTITY & SYSTEM PROFILE`
+
+</div>
+
+```bash
+┌──[rahul@github]─[~/profile]
+└─$ whoami
+
+NAME       : Rahul Hiratsingh Sisode
+ROLE       : AI/ML Engineer
+SPECIALTY  : Cybersecurity & Ethical Hacking
+DOMAIN     : Full-Stack Development
+STATUS     : Open-Source Maintainer
+CURRENT    : AgentForge
+```
 
 I'm **Rahul Hiratsingh Sisode**, an AI & ML Engineering graduate from **Gharda Institute of Technology, Mumbai University**.
 
 I hold a Diploma in Computer Science and am pursuing an online MBA through **Symbiosis Centre for Distance Learning**.
 
-I enjoy building practical applications across **artificial intelligence, cybersecurity, automation, and full-stack development**.
+I enjoy engineering practical applications across **Artificial Intelligence, Cybersecurity, Automation, and Full-Stack Development**.
 
-Currently maintaining **[AgentForge](https://github.com/Rahul1613/agentforge)**, an open-source Python AI agent framework published on PyPI as `agentforge-lite`.
+My focus is on building intelligent systems, exploring application security, developing useful software, and contributing to open-source technology.
 
-- 🤖 Building AI/ML applications and open-source agent tooling.
-- 🔐 Learning and applying ethical hacking and application security.
-- 💻 Building full-stack web applications and REST APIs.
-- 🐧 Working with Kali Linux, Ubuntu, and Linux security environments.
-- 🚀 Building, testing, and deploying practical software projects.
-- 🤝 Open to collaboration, technical discussions, and opportunities.
+```python
+class RahulSisode:
+
+    def __init__(self):
+        self.name = "Rahul Hiratsingh Sisode"
+        self.primary_domain = "Artificial Intelligence & ML"
+
+        self.specializations = [
+            "Cybersecurity",
+            "Ethical Hacking",
+            "Full-Stack Development",
+            "Automation",
+            "Open Source Engineering"
+        ]
+
+        self.current_project = "AgentForge"
+
+    def mission(self):
+        return "Build practical technology. Understand systems. Solve problems."
+```
 
 ---
 
-## ⚡ Currently Building — AgentForge
-
 <div align="center">
 
-<a href="https://github.com/Rahul1613/agentforge">
-<img src="https://img.shields.io/badge/OPEN--SOURCE-AGENTFORGE-06B6D4?style=for-the-badge"/>
-</a>
-
-### AgentForge — Python AI Agent Framework
-
-**A minimal, practical framework for building intelligent AI agents.**
+### `02 // OPERATIONAL FOCUS`
 
 </div>
 
-| Feature | Description |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [01] ARTIFICIAL INTELLIGENCE
+
+Building AI/ML applications, intelligent agents, and open-source agent tooling.
+
+</td>
+<td width="50%" valign="top">
+
+### [02] CYBERSECURITY
+
+Learning and applying ethical hacking, website security assessment, and application security.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [03] SOFTWARE ENGINEERING
+
+Building full-stack web applications, REST APIs, and practical software projects.
+
+</td>
+<td width="50%" valign="top">
+
+### [04] LINUX ENVIRONMENTS
+
+Working with Kali Linux, Ubuntu, and Linux security environments.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### `03 // ACTIVE PROJECT`
+
+<img src="https://img.shields.io/badge/OPEN_SOURCE-AGENTFORGE-00F5D4?style=for-the-badge&logo=github&logoColor=black"/>
+
+# AGENTFORGE
+
+**A Minimal Python AI Agent Framework**
+
+</div>
+
+```text
+AGENTFORGE/
+│
+├── AI AGENT FRAMEWORK
+├── DIRECT HTTP PROVIDERS
+├── WORKSPACE-SANDBOXED TOOLS
+├── SQLITE FTS5 MEMORY
+├── DAG-BASED PLANNING
+└── MULTI-AGENT HANDOFFS
+```
+
+An open-source Python AI agent framework published on PyPI as `agentforge-lite`.
+
+| Component | Implementation |
 |---|---|
-| HTTP Providers | Direct HTTP-based model providers using HTTPX |
-| Sandboxed Tools | Workspace-sandboxed tool execution |
-| Agent Memory | SQLite FTS5 persistent memory |
-| DAG Planning | Structured task planning |
-| Multi-Agent | Agent handoffs and orchestration |
-| Compatibility | Python 3.11+ |
+| Language | Python 3.11+ |
+| HTTP Providers | HTTPX |
+| Tool Execution | Workspace sandboxing |
+| Memory | SQLite FTS5 |
+| Planning | DAG planning |
+| Orchestration | Multi-agent handoffs |
 
 <div align="center">
 
 <a href="https://github.com/Rahul1613/agentforge">
-<img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/01_SOURCE_CODE-00F5D4?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
+
 <a href="https://rahul1613.github.io/agentforge/">
-<img src="https://img.shields.io/badge/Documentation-Read_Docs-06B6D4?style=for-the-badge&logo=readthedocs"/>
+<img src="https://img.shields.io/badge/02_DOCUMENTATION-00F5D4?style=for-the-badge&logo=readthedocs&logoColor=black"/>
 </a>
+
 <a href="https://pypi.org/project/agentforge-lite/">
-<img src="https://img.shields.io/badge/PyPI-agentforge--lite-3775A9?style=for-the-badge&logo=pypi"/>
+<img src="https://img.shields.io/badge/03_PYPI_PACKAGE-00F5D4?style=for-the-badge&logo=pypi&logoColor=black"/>
 </a>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-### 01. AgentForge
-**Minimal Python AI Agent Framework**
-
-Direct HTTP providers (`httpx`), workspace-sandboxed tools, SQLite FTS5 memory, DAG planning, and multi-agent handoffs.
-
-[GitHub](https://github.com/Rahul1613/agentforge) · [Documentation](https://rahul1613.github.io/agentforge/) · [PyPI](https://pypi.org/project/agentforge-lite/)
-
-### 02. WebGuard
-**Website Security Assessment & Vulnerability Scanner**
-
-A cybersecurity project focused on website security assessment and vulnerability scanning.
-
-[GitHub Repository](https://github.com/Rahul1613/WebGuard-Website-Security-Vulnerability-Scanner)
-
-### 03. PhishGuard AI
-**Machine Learning-Based Phishing Detection**
-
-An AI-powered engine for phishing URL classification.
-
-[GitHub](https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE) · [Live Demo](https://phishing-detection-ai-powered.netlify.app)
-
-### 04. CrackStation
-**Desktop Security Testing Utilities**
-
-A desktop GUI for security testing utilities.
-
-[GitHub Repository](https://github.com/Rahul1613/crackstation)
-
-### 05. SecurePass AI
-**Client-Side Password Strength Analysis**
-
-A browser-based password strength analysis application.
-
-[GitHub](https://github.com/Rahul1613/SecurePass-AI-) · [Live Demo](https://securepass-ai.netlify.app)
-
-### 06. Scalnex
-**Business Growth & Job Discovery Platform**
-
-A platform focused on business growth, networking, and job discovery.
-
-[GitHub](https://github.com/Rahul1613/Scalnex-Intelligent-Business-Growth-Networking-Job-Platform) · [Live Demo](https://scalnex-businessgrowthplatform.netlify.app)
-
-### 07. Victarc
-**Gamified Fitness & Personal Growth Platform**
-
-A platform combining fitness, gamification, and personal development.
-
-[GitHub](https://github.com/Rahul1613/Victarc) · [Website](https://victarc.in)
-
-### 08. Hyrinx
-**Website Rental Marketplace**
-
-A website rental marketplace project.
-
-[GitHub Repository](https://github.com/Rahul1613/hyrinx-rental-website)
-
-### 09. Om Construction
-**Corporate Website & Project Gallery**
-
-A corporate web presence showcasing construction services and projects.
-
-[GitHub](https://github.com/Rahul1613/Om-construction-profile) · [Website](https://omconstruction.in)
-
----
-
-## 🛠️ Technologies & Tools
-
 <div align="center">
 
-### Programming Languages
+### `04 // PROJECT DATABASE`
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css"/>
-
-### Frameworks & Development
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,tailwind,vite"/>
-
-### Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=sqlite,mongodb,firebase,aws"/>
-
-### Tools & Operating Systems
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,ubuntu,docker"/>
+**SELECT * FROM projects WHERE status = 'FEATURED';**
 
 </div>
 
----
+<table>
+<tr>
+<th>PROJECT</th>
+<th>ENGINEERING DESCRIPTION</th>
+<th>ACCESS</th>
+</tr>
 
-## 📊 GitHub Analytics
+<tr>
+<td><b>01 / AgentForge</b></td>
+<td>Minimal Python 3.11+ AI agent framework with HTTPX providers, workspace-sandboxed tools, SQLite FTS5 memory, DAG planning, and multi-agent handoffs.</td>
+<td><a href="https://github.com/Rahul1613/agentforge">SOURCE</a> · <a href="https://rahul1613.github.io/agentforge/">DOCS</a> · <a href="https://pypi.org/project/agentforge-lite/">PYPI</a></td>
+</tr>
+
+<tr>
+<td><b>02 / WebGuard</b></td>
+<td>Website security assessment and vulnerability scanning.</td>
+<td><a href="https://github.com/Rahul1613/WebGuard-Website-Security-Vulnerability-Scanner">SOURCE</a></td>
+</tr>
+
+<tr>
+<td><b>03 / PhishGuard AI</b></td>
+<td>Machine-learning-based phishing URL classification.</td>
+<td><a href="https://github.com/Rahul1613/AI-POWERED-PHISHING-DETECTION-ENGINE-ENTERPRISE-ACTIVE">SOURCE</a> · <a href="https://phishing-detection-ai-powered.netlify.app">LIVE DEMO</a></td>
+</tr>
+
+<tr>
+<td><b>04 / CrackStation</b></td>
+<td>Desktop GUI for security testing utilities.</td>
+<td><a href="https://github.com/Rahul1613/crackstation">SOURCE</a></td>
+</tr>
+
+<tr>
+<td><b>05 / SecurePass AI</b></td>
+<td>Client-side password strength analysis.</td>
+<td><a href="https://github.com/Rahul1613/SecurePass-AI-">SOURCE</a> · <a href="https://securepass-ai.netlify.app">LIVE DEMO</a></td>
+</tr>
+
+<tr>
+<td><b>06 / Scalnex</b></td>
+<td>Business growth and job discovery platform.</td>
+<td><a href="https://github.com/Rahul1613/Scalnex-Intelligent-Business-Growth-Networking-Job-Platform">SOURCE</a> · <a href="https://scalnex-businessgrowthplatform.netlify.app">LIVE DEMO</a></td>
+</tr>
+
+<tr>
+<td><b>07 / Victarc</b></td>
+<td>Gamified fitness and personal-growth platform.</td>
+<td><a href="https://github.com/Rahul1613/Victarc">SOURCE</a> · <a href="https://victarc.in">WEBSITE</a></td>
+</tr>
+
+<tr>
+<td><b>08 / Hyrinx</b></td>
+<td>Website rental marketplace.</td>
+<td><a href="https://github.com/Rahul1613/hyrinx-rental-website">SOURCE</a></td>
+</tr>
+
+<tr>
+<td><b>09 / Om Construction</b></td>
+<td>Corporate website and project gallery.</td>
+<td><a href="https://github.com/Rahul1613/Om-construction-profile">SOURCE</a> · <a href="https://omconstruction.in">WEBSITE</a></td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rahul1613&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+### `05 // TECHNOLOGY ARSENAL`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul1613&layout=compact&theme=tokyonight&hide_border=true"/>
+</div>
+
+<div align="center">
+
+**PROGRAMMING & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,react,nodejs,flask&theme=dark"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Rahul1613&theme=tokyonight&hide_border=true"/>
+**DATABASES & CLOUD**
+
+<img src="https://skillicons.dev/icons?i=sqlite,mongodb,firebase,aws&theme=dark"/>
+
+<br/><br/>
+
+**OPERATING SYSTEMS & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,git,github,docker,vscode&theme=dark"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Rahul1613/Rahul1613/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+### `06 // GITHUB SYSTEM ANALYTICS`
+
+**LIVE DEVELOPMENT STATISTICS**
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rahul1613&show_icons=true&theme=transparent&hide_border=true&title_color=00F5D4&icon_color=00F5D4&text_color=94A3B8&rank_icon=github&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul1613&layout=compact&theme=transparent&hide_border=true&title_color=00F5D4&text_color=94A3B8"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Rahul1613&theme=transparent&hide_border=true&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=94A3B8&dates=64748B"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+<div align="center">
+
+### `07 // CONTRIBUTION MATRIX`
+
+**EVERY COMMIT LEAVES A TRACE**
+
+<img width="100%" src="https://raw.githubusercontent.com/Rahul1613/Rahul1613/output/github-contribution-grid-snake-dark.svg" alt="Contribution activity animation"/>
+
+</div>
+
+---
 
 <div align="center">
+
+### `08 // NETWORK CONNECTION`
+
+**ESTABLISH CONNECTION**
+
+<br/>
 
 <a href="https://github.com/Rahul1613">
-<img src="https://img.shields.io/badge/GitHub-Rahul1613-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-RAHUL1613-00F5D4?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 <a href="https://www.linkedin.com/in/rahul-s-371873250/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00F5D4?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 
 <a href="https://github.com/Rahul1613/agentforge">
-<img src="https://img.shields.io/badge/AgentForge-Explore-06B6D4?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/AGENTFORGE-EXPLORE-00F5D4?style=for-the-badge&logo=python&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-### "BUILD. BREAK. LEARN. REPEAT."
+```text
+[ SYSTEM MESSAGE ]
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=120&section=footer"/>
+THINK DEEPER.
+BUILD SMARTER.
+SECURE EVERYTHING.
+KEEP ENGINEERING.
+```
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:061A20,100:020617&height=120&section=footer"/>
 
 </div>
+
+<!-- END OF PROFILE -->
