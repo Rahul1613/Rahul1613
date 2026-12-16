@@ -87,7 +87,7 @@ The grid of green squares is the **GitHub Contribution Graph**. Here is mine, wi
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rahul1613&bg_color=0d1117&color=7C3AED&line=00B8D9&point=ffffff&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" width="100%" />
+<img src="https://ghchart.rshah.org/7C3AED/Rahul1613" alt="Contribution calendar" width="95%" />
 
 </div>
 
